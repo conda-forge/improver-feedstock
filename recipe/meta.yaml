@@ -1,5 +1,5 @@
 {% set name = "improver" %}
-{% set version = "1.19.0" %}
+{% set version = "1.20.0" %}
 
 package:
   name: {{ name }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/metoppv/improver/archive/{{ version }}.tar.gz
-  sha256: f81635c76abd81e7ce088bcdf70fbf3c62f6db8869c03e7dc27e4e3a85ef7a7b
+  sha256: d770fa5383f24de8900afcb0ed9ac23698bd5b0b800b745a0a255f3dcfc9f7cf
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script_env:
     - SETUPTOOLS_SCM_PRETEND_VERSION={{ version }}
   script: python -m pip install . -vv
